@@ -1,0 +1,14 @@
+{
+  "name": "expense-tracker",
+  "version": "1.0.0",
+  "description": "DBMS Mini Project - Expense Tracker (Full Stack)",
+  "scripts": {
+    "setup-db": "node setup-db.js",
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "install-deps": "cd backend && npm install"
+  },
+  "keywords": ["expense", "tracker", "finance", "mysql", "express", "react"],
+  "author": "Your Name",
+  "license": "MIT"
+}
